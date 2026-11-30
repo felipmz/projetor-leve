@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Foto em foco: escurece, mostra o lápis no centro (OK troca a foto) e o anel laranja. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true">
+        <layer-list>
+            <item>
+                <shape android:shape="oval">
+                    <solid android:color="@color/escurecer_foto" />
+                    <stroke android:width="4dp" android:color="?attr/cor_foco" />
+                </shape>
+            </item>
+            <item
+                android:width="28dp"
+                android:height="28dp"
+                android:drawable="@drawable/ic_editar_branco"
+                android:gravity="center" />
+        </layer-list>
+    </item>
+    <item android:drawable="@android:color/transparent" />
+</selector>

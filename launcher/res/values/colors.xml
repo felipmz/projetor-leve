@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema claro (valores de ?attr/cor_* em styles.xml). -->
+    <color name="fundo_topo">#EEE7EE</color>
+    <color name="fundo_meio">#E6E0EA</color>
+    <color name="fundo_base">#F1EBEE</color>
+    <color name="cartao">#FAF8FB</color>
+    <color name="cartao_borda">#CFC7D8</color>
+    <color name="slot">#EFEBF1</color>
+    <color name="texto">#1D1B22</color>
+    <color name="texto_suave">#6E6A75</color>
+    <color name="foco">#FF7A00</color>
+    <color name="trilho">#CBC3D4</color>
+    <color name="verde">#1FAA4A</color>
+    <color name="azul">#1E6FE6</color>
+    <color name="laranja">#F2994A</color>
+    <color name="vermelho">#EB5757</color>
+    <color name="verde_claro">#DDF5E4</color>
+    <color name="escuro">#2A2830</color>
+    <color name="escuro_foco">#3A3644</color>
+    <color name="aparelho_topo">#3B3350</color>
+    <color name="aparelho_base">#24202D</color>
+    <color name="aparelho_detalhe">#B9B4C6</color>
+    <color name="branco">#FFFFFF</color>
+    <color name="escurecer_foto">#73000000</color>
+    <color name="desmarcado">#A6201D26</color>
+    <color name="sombra_perto">#1F2B2238</color>
+    <color name="sombra_longe">#0F2B2238</color>
+
+    <!-- Tema escuro. -->
+    <color name="escuro_fundo_topo">#1C1A21</color>
+    <color name="escuro_fundo_meio">#16151B</color>
+    <color name="escuro_fundo_base">#1E1C23</color>
+    <color name="escuro_cartao">#27252D</color>
+    <color name="escuro_cartao_borda">#3B3843</color>
+    <color name="escuro_slot">#312E38</color>
+    <color name="escuro_texto">#ECE8F2</color>
+    <color name="escuro_texto_suave">#A29EAC</color>
+    <color name="escuro_trilho">#423E4B</color>
+    <color name="escuro_sombra_perto">#59000000</color>
+    <color name="escuro_sombra_longe">#2E000000</color>
+    <color name="escuro_selo">#1D3A27</color>
+    <color name="escuro_botao">#3C3847</color>
+    <color name="escuro_botao_foco">#4C4759</color>
+    <color name="escuro_destaque">#3C3847</color>
+
+    <!-- Tema Cinema (base escura, preto profundo, vermelho cortina). -->
+    <color name="cinema_fundo">#141217</color>
+    <color name="cinema_vinheta">#F2000000</color>
+    <color name="cinema_cartao">#991D1B22</color>
+    <color name="cinema_slot">#2A2730</color>
+    <color name="cinema_texto">#F3EFF6</color>
+    <color name="cinema_texto_suave">#A09AA9</color>
+    <color name="cinema_trilho">#36323D</color>
+    <color name="cinema_selo">#1D3A27</color>
+    <color name="cinema_botao">#3A1C22</color>
+    <color name="cinema_botao_foco">#4E232B</color>
+    <color name="cinema_destaque">#2E2B33</color>
+    <color name="cinema_foco">#E0243A</color>
+    <!-- Janela do perfil no Cinema: opaca, um tom acima do fundo, com borda clara fina (efeito fosco). -->
+    <color name="cinema_dialogo">#24212A</color>
+    <color name="cinema_dialogo_borda">#2EFFFFFF</color>
+    <color name="transparente">#00000000</color>
+</resources>

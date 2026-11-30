@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ações do sistema: o foco começa em Cancelar, para um OK sem querer não desligar nada. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/dialogo"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="22dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="?attr/fonte_titulo"
+        android:text="@string/acoes_do_sistema"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:orientation="horizontal">
+
+        <LinearLayout style="@style/AcaoDoSistema">
+
+            <ImageButton
+                android:id="@+id/botao_reiniciar"
+                style="@style/BotaoRedondo"
+                android:layout_marginStart="0dp"
+                android:contentDescription="@string/reiniciar"
+                android:src="@drawable/ic_reiniciar" />
+
+            <TextView
+                style="@style/RotuloAcao"
+                android:text="@string/reiniciar" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/AcaoDoSistema">
+
+            <ImageButton
+                android:id="@+id/botao_desligar"
+                style="@style/BotaoRedondo"
+                android:layout_marginStart="0dp"
+                android:contentDescription="@string/desligar"
+                android:src="@drawable/ic_desligar" />
+
+            <TextView
+                style="@style/RotuloAcao"
+                android:text="@string/desligar" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/AcaoDoSistema">
+
+            <ImageButton
+                android:id="@+id/botao_cancelar"
+                style="@style/BotaoRedondo"
+                android:layout_marginStart="0dp"
+                android:contentDescription="@string/cancelar"
+                android:src="@drawable/ic_fechar" />
+
+            <TextView
+                style="@style/RotuloAcao"
+                android:text="@string/cancelar" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

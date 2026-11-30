@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    style="@style/Tela">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/saudacao"
+            style="@style/Saudacao"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/botao_config"
+                style="@style/BotaoRedondo"
+                android:contentDescription="@string/configuracoes"
+                android:src="@drawable/ic_engrenagem" />
+
+            <ImageButton
+                android:id="@+id/botao_busca"
+                style="@style/BotaoRedondo"
+                android:contentDescription="@string/buscar"
+                android:src="@drawable/ic_busca" />
+
+            <ImageButton
+                android:id="@+id/botao_perfil"
+                style="@style/BotaoRedondo"
+                android:contentDescription="@string/perfil"
+                android:foreground="@drawable/foco_circulo"
+                android:src="@drawable/ic_perfil" />
+        </LinearLayout>
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/aba_inicio"
+            style="@style/Aba"
+            android:text="@string/inicio" />
+
+        <TextView
+            android:id="@+id/aba_apps"
+            style="@style/Aba"
+            android:text="@string/apps" />
+
+        <TextView
+            android:id="@+id/aba_recentes"
+            style="@style/Aba"
+            android:text="@string/recentes" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:clipChildren="false"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="14dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/conteudo_inicio"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipChildren="false"
+            android:orientation="vertical">
+
+            <LinearLayout
+                style="@style/Cartao"
+                android:layout_width="match_parent"
+                android:background="@null"
+                android:layout_height="0dp"
+                android:clipChildren="false"
+                android:clipToPadding="false">
+
+                <LinearLayout style="@style/CabecalhoCartao">
+
+                    <TextView
+                        style="@style/TituloCartao"
+                        android:text="@string/trailers" />
+                </LinearLayout>
+
+                <HorizontalScrollView
+                    android:id="@+id/rolagem_trailers"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:clipChildren="false"
+                    android:clipToPadding="false"
+                    android:paddingTop="8dp"
+                    android:scrollbars="none">
+
+                    <LinearLayout
+                        android:id="@+id/lista_trailers"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:clipChildren="false"
+                        android:orientation="horizontal" />
+                </HorizontalScrollView>
+            </LinearLayout>
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="?attr/fundo_prateleira"
+                android:clipChildren="false"
+                android:clipToPadding="?attr/recortar_prateleira"
+                android:padding="14dp"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/prateleira"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:clipChildren="false"
+                    android:orientation="horizontal" />
+            </HorizontalScrollView>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/conteudo_apps"
+            android:clipChildren="false"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <EditText
+                android:id="@+id/busca"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/painel_lista"
+                android:hint="@string/buscar"
+                android:imeOptions="actionSearch"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:textSize="14sp"
+                android:visibility="gone" />
+
+            <GridView
+                android:id="@+id/grade_apps"
+                style="@style/Grade" />
+        </LinearLayout>
+
+        <GridView
+            android:id="@+id/grade_recentes"
+            style="@style/Grade"
+            android:visibility="gone" />
+    </FrameLayout>
+</LinearLayout>

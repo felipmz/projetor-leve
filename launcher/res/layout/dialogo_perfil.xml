@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="360dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/dialogo"
+    android:orientation="vertical"
+    android:padding="22dp">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <!-- A foto é o botão: OK troca. Em foco ela escurece e mostra o lápis. -->
+        <FrameLayout
+            android:id="@+id/botao_trocar_foto"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:clickable="true"
+            android:contentDescription="@string/trocar_foto"
+            android:focusable="true"
+            android:foreground="@drawable/foco_foto">
+
+            <ImageView
+                android:id="@+id/foto_atual"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:background="@drawable/circulo"
+                android:importantForAccessibility="no" />
+
+        </FrameLayout>
+
+        <ImageButton
+            android:id="@+id/botao_remover_foto"
+            style="@style/BotaoRedondo"
+            android:layout_marginStart="16dp"
+            android:contentDescription="@string/remover_foto"
+            android:src="@drawable/ic_lixeira" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:text="@string/seu_nome"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- Passar pelo nome seleciona a moldura (sem teclado); OK ativa o campo e abre o
+         teclado; Voltar fecha o teclado e devolve a seleção à moldura. -->
+    <FrameLayout
+        android:id="@+id/moldura_nome"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/painel_lista"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="@drawable/foco_tile">
+
+        <app.leve.launcher.CampoTexto
+            android:id="@+id/campo_nome"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@null"
+            android:cursorVisible="false"
+            android:focusable="false"
+            android:hint="@string/seu_nome_dica"
+            android:imeOptions="actionDone"
+            android:importantForAutofill="no"
+            android:inputType="textPersonName|textCapWords"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:textSize="15sp" />
+    </FrameLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:text="@string/tema"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:id="@+id/lista_temas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:text="@string/tela_inicial"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- Ligada: a Leve abre ao ligar o projetor. Desligada: volta a tela de fábrica e a Leve fica como app. -->
+    <Switch
+        android:id="@+id/chave_tela_inicial"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/painel_lista"
+        android:foreground="@drawable/foco_tile"
+        android:paddingStart="14dp"
+        android:paddingEnd="10dp"
+        android:text="@string/usar_leve_ao_ligar"
+        android:textColor="?attr/cor_texto"
+        android:textSize="15sp" />
+
+    <!-- Abre a aba Apps no modo de marcar e desmarcar favoritos. -->
+    <TextView
+        android:id="@+id/botao_favoritos"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/painel_lista"
+        android:clickable="true"
+        android:drawableStart="@drawable/ic_estrela"
+        android:drawablePadding="10dp"
+        android:focusable="true"
+        android:foreground="@drawable/foco_tile"
+        android:gravity="center_vertical"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:text="@string/escolher_favoritos"
+        android:textColor="?attr/cor_texto"
+        android:textSize="15sp" />
+
+    <!-- Abre a tela de otimização (RAM, armazenamento, temperatura e apps em segundo plano). -->
+    <TextView
+        android:id="@+id/botao_sistema_interno"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/painel_lista"
+        android:clickable="true"
+        android:drawableStart="@drawable/ic_projetor"
+        android:drawablePadding="10dp"
+        android:focusable="true"
+        android:foreground="@drawable/foco_tile"
+        android:gravity="center_vertical"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:text="@string/ver_sistema_interno"
+        android:textColor="?attr/cor_texto"
+        android:textSize="15sp" />
+
+    <!-- Abre reiniciar / desligar / cancelar. Oculto a pedido do dono (2026-11-20): o reinício
+         travou uma vez e o desligamento total não religava pelo controle. Para reativar,
+         tirar o visibility="gone" (ver DIARIO.md). -->
+    <TextView
+        android:id="@+id/botao_acoes_sistema"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/painel_lista"
+        android:clickable="true"
+        android:drawableStart="@drawable/ic_desligar"
+        android:drawablePadding="10dp"
+        android:focusable="true"
+        android:foreground="@drawable/foco_tile"
+        android:gravity="center_vertical"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:text="@string/acoes_do_sistema"
+        android:textColor="?attr/cor_texto"
+        android:textSize="15sp" />
+
+</LinearLayout>

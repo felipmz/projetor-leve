@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Temas de cor. Sem animações de janela: a troca de tela é instantânea.
+         Para criar outro tema: um estilo aqui com todas as cor_* e uma entrada em Tema.java. -->
+    <style name="Tema" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@drawable/fundo</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:colorAccent">@color/texto</item>
+        <item name="android:textColor">@color/texto</item>
+        <item name="cor_fundo_topo">@color/fundo_topo</item>
+        <item name="cor_fundo_meio">@color/fundo_meio</item>
+        <item name="cor_fundo_base">@color/fundo_base</item>
+        <item name="cor_cartao">@color/cartao</item>
+        <item name="cor_cartao_borda">@color/cartao_borda</item>
+        <item name="cor_dialogo">@color/cartao</item>
+        <item name="cor_dialogo_borda">@color/cartao_borda</item>
+        <item name="cor_slot">@color/slot</item>
+        <item name="cor_texto">@color/texto</item>
+        <item name="cor_texto_suave">@color/texto_suave</item>
+        <item name="cor_trilho">@color/trilho</item>
+        <item name="cor_sombra_perto">@color/sombra_perto</item>
+        <item name="cor_sombra_longe">@color/sombra_longe</item>
+        <item name="cor_selo">@color/verde_claro</item>
+        <item name="cor_botao">@color/escuro</item>
+        <item name="cor_botao_foco">@color/escuro_foco</item>
+        <item name="cor_destaque">@color/branco</item>
+        <item name="cor_foco_interno">@color/branco</item>
+        <item name="cor_foco">@color/foco</item>
+        <item name="fundo_prateleira">@drawable/cartao</item>
+        <item name="recortar_prateleira">true</item>
+        <item name="fonte_titulo">sans-serif</item>
+        <item name="luz_ambiente">false</item>
+        <item name="seletor_grade">@drawable/foco_tile</item>
+    </style>
+
+    <style name="Tema.Escuro" parent="@android:style/Theme.DeviceDefault.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@drawable/fundo</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:colorAccent">@color/escuro_texto</item>
+        <item name="android:textColor">@color/escuro_texto</item>
+        <item name="android:textColorHint">@color/escuro_texto_suave</item>
+        <item name="cor_fundo_topo">@color/escuro_fundo_topo</item>
+        <item name="cor_fundo_meio">@color/escuro_fundo_meio</item>
+        <item name="cor_fundo_base">@color/escuro_fundo_base</item>
+        <item name="cor_cartao">@color/escuro_cartao</item>
+        <item name="cor_cartao_borda">@color/escuro_cartao_borda</item>
+        <item name="cor_dialogo">@color/escuro_cartao</item>
+        <item name="cor_dialogo_borda">@color/escuro_cartao_borda</item>
+        <item name="cor_slot">@color/escuro_slot</item>
+        <item name="cor_texto">@color/escuro_texto</item>
+        <item name="cor_texto_suave">@color/escuro_texto_suave</item>
+        <item name="cor_trilho">@color/escuro_trilho</item>
+        <item name="cor_sombra_perto">@color/escuro_sombra_perto</item>
+        <item name="cor_sombra_longe">@color/escuro_sombra_longe</item>
+        <item name="cor_selo">@color/escuro_selo</item>
+        <item name="cor_botao">@color/escuro_botao</item>
+        <item name="cor_botao_foco">@color/escuro_botao_foco</item>
+        <item name="cor_destaque">@color/escuro_destaque</item>
+        <item name="cor_foco_interno">@color/escuro_cartao</item>
+        <item name="cor_foco">@color/foco</item>
+        <item name="fundo_prateleira">@drawable/cartao</item>
+        <item name="recortar_prateleira">true</item>
+        <item name="fonte_titulo">sans-serif</item>
+        <item name="luz_ambiente">false</item>
+        <item name="seletor_grade">@drawable/foco_tile</item>
+    </style>
+
+    <!-- Cinema: preto profundo com vinheta, cartões discretos, prateleira sem caixa,
+         foco vermelho, fonte de cartaz e luz de fundo na cor do app focado. -->
+    <style name="Tema.Cinema" parent="@android:style/Theme.DeviceDefault.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@drawable/fundo_cinema</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:colorAccent">@color/cinema_texto</item>
+        <item name="android:textColor">@color/cinema_texto</item>
+        <item name="android:textColorHint">@color/cinema_texto_suave</item>
+        <item name="cor_fundo_topo">@color/cinema_fundo</item>
+        <item name="cor_fundo_meio">@color/cinema_fundo</item>
+        <item name="cor_fundo_base">@color/cinema_fundo</item>
+        <item name="cor_cartao">@color/cinema_cartao</item>
+        <item name="cor_cartao_borda">@color/transparente</item>
+        <item name="cor_dialogo">@color/cinema_dialogo</item>
+        <item name="cor_dialogo_borda">@color/cinema_dialogo_borda</item>
+        <item name="cor_slot">@color/cinema_slot</item>
+        <item name="cor_texto">@color/cinema_texto</item>
+        <item name="cor_texto_suave">@color/cinema_texto_suave</item>
+        <item name="cor_trilho">@color/cinema_trilho</item>
+        <item name="cor_sombra_perto">@color/transparente</item>
+        <item name="cor_sombra_longe">@color/transparente</item>
+        <item name="cor_selo">@color/cinema_selo</item>
+        <item name="cor_botao">@color/cinema_botao</item>
+        <item name="cor_botao_foco">@color/cinema_botao_foco</item>
+        <item name="cor_destaque">@color/cinema_destaque</item>
+        <item name="cor_foco_interno">@color/transparente</item>
+        <item name="cor_foco">@color/cinema_foco</item>
+        <item name="fundo_prateleira">@null</item>
+        <item name="recortar_prateleira">false</item>
+        <item name="fonte_titulo">@font/bebas_neue</item>
+        <item name="luz_ambiente">true</item>
+        <item name="seletor_grade">@color/transparente</item>
+    </style>
+
+    <style name="Tela">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingStart">40dp</item>
+        <item name="android:paddingEnd">40dp</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">20dp</item>
+    </style>
+
+    <style name="Saudacao">
+        <item name="android:fontFamily">?attr/fonte_titulo</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/cor_texto</item>
+    </style>
+
+    <!-- Coluna de uma ação do sistema: botão redondo com o nome embaixo. -->
+    <style name="AcaoDoSistema">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">14dp</item>
+        <item name="android:layout_marginEnd">14dp</item>
+        <item name="android:gravity">center_horizontal</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+    <style name="RotuloAcao">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:textColor">?attr/cor_texto_suave</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+    <style name="BotaoRedondo">
+        <item name="android:layout_width">52dp</item>
+        <item name="android:layout_height">52dp</item>
+        <item name="android:layout_marginStart">12dp</item>
+        <item name="android:background">@drawable/circulo</item>
+        <item name="android:padding">13dp</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="Aba">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginEnd">8dp</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:paddingEnd">18dp</item>
+        <item name="android:paddingTop">7dp</item>
+        <item name="android:paddingBottom">7dp</item>
+        <item name="android:background">@drawable/aba</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">?attr/cor_texto_suave</item>
+        <item name="android:focusable">true</item>
+        <item name="android:clickable">true</item>
+    </style>
+
+    <style name="Cartao">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:background">@drawable/cartao</item>
+        <item name="android:padding">14dp</item>
+    </style>
+
+    <!-- Cartão inteiro é um só botão: o OK entra, as setas saem para os vizinhos. -->
+    <style name="CartaoFocavel" parent="Cartao">
+        <item name="android:clipChildren">false</item>
+        <item name="android:focusable">true</item>
+        <item name="android:clickable">true</item>
+        <item name="android:foreground">@drawable/foco_cartao</item>
+    </style>
+
+    <style name="PreviaApps">
+        <item name="android:clipChildren">false</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_gravity">center_horizontal</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:columnCount">2</item>
+        <item name="android:useDefaultMargins">false</item>
+    </style>
+
+    <style name="CabecalhoCartao">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:padding">4dp</item>
+    </style>
+
+    <style name="IconePequeno">
+        <item name="android:layout_width">20dp</item>
+        <item name="android:layout_height">20dp</item>
+        <item name="android:layout_marginEnd">10dp</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+
+    <style name="TituloCartao">
+        <item name="android:fontFamily">?attr/fonte_titulo</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/cor_texto</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <style name="Seta">
+        <item name="android:layout_width">16dp</item>
+        <item name="android:layout_height">16dp</item>
+        <item name="android:src">@drawable/ic_seta</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+
+    <style name="LinhaMetrica">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingEnd">4dp</item>
+    </style>
+
+    <style name="RotuloMetrica">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">?attr/cor_texto</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <style name="ValorMetrica">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minWidth">36dp</item>
+        <item name="android:gravity">end</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/cor_texto</item>
+    </style>
+
+    <style name="Barra" parent="@android:style/Widget.DeviceDefault.Light.ProgressBar.Horizontal">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">8dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginStart">10dp</item>
+        <item name="android:layout_marginEnd">10dp</item>
+        <item name="android:max">100</item>
+        <item name="android:indeterminate">false</item>
+    </style>
+
+    <style name="CartaoMetrica">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:background">@drawable/cartao</item>
+        <item name="android:padding">14dp</item>
+    </style>
+
+    <style name="ValorGrande">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/cor_texto</item>
+    </style>
+
+    <style name="DetalheMetrica">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">?attr/cor_texto_suave</item>
+    </style>
+
+    <style name="Grade">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:numColumns">6</item>
+        <item name="android:columnWidth">112dp</item>
+        <item name="android:stretchMode">spacingWidthUniform</item>
+        <item name="android:verticalSpacing">12dp</item>
+        <item name="android:padding">4dp</item>
+        <item name="android:clipToPadding">false</item>
+        <item name="android:listSelector">?attr/seletor_grade</item>
+        <item name="android:clipChildren">false</item>
+        <item name="android:drawSelectorOnTop">true</item>
+        <item name="android:scrollbars">none</item>
+    </style>
+
+</resources>

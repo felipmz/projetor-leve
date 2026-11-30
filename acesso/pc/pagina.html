@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ponte SSH do projetor</title>
+<style>
+  :root { color-scheme: dark; }
+  body { background:#101418; color:#e8eef2; font-family:system-ui,sans-serif;
+         margin:0; padding:24px; line-height:1.5; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  p  { font-size:16px; color:#aab4bd; margin:4px 0 16px; }
+  textarea { width:100%; box-sizing:border-box; height:150px; font-size:17px;
+             font-family:monospace; background:#0a0d10; color:#7ee787;
+             border:1px solid #30363d; border-radius:8px; padding:12px; }
+  button { margin-top:12px; font-size:18px; padding:12px 20px; border:0;
+           border-radius:8px; background:#2ea043; color:#fff; }
+  ol { font-size:16px; } li { margin:6px 0; }
+</style>
+</head>
+<body>
+  <h1>Ponte SSH do projetor</h1>
+  <p>Copie o comando, cole no Termux e aperte Enter.</p>
+  <textarea id="cmd" readonly>pkg install -y openssh && mkdir -p ~/.ssh && chmod 700 ~/.ssh && echo '__CHAVE_PUBLICA__' >> ~/.ssh/authorized_keys && chmod 600 ~/.ssh/authorized_keys && (pkill sshd 2>/dev/null; sshd) && echo PRONTO-usuario=$(whoami)</textarea>
+  <button onclick="var t=document.getElementById('cmd');t.select();document.execCommand('copy');this.textContent='Copiado!'">Copiar comando</button>
+  <ol>
+    <li>Toque em <b>Copiar comando</b>.</li>
+    <li>Abra o <b>Termux</b>, segure a tela e toque em <b>Colar</b>.</li>
+    <li>Aperte <b>Enter</b> (precisa de internet no projetor). No fim deve aparecer <b>PRONTO-usuario=u0_a...</b></li>
+    <li>Deixe o Termux aberto e volte para o PC.</li>
+  </ol>
+</body>
+</html>

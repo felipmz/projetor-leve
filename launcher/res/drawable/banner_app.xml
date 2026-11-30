@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <gradient android:angle="315" android:startColor="@color/aparelho_topo" android:endColor="@color/aparelho_base" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/ic_app" android:gravity="center" android:width="96dp" android:height="96dp" />
+</layer-list>

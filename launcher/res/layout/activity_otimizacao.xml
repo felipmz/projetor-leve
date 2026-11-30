@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Tela">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/botao_voltar"
+            style="@style/BotaoRedondo"
+            android:layout_marginStart="0dp"
+            android:contentDescription="@string/voltar"
+            android:src="@drawable/ic_voltar" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="18dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="?attr/fonte_titulo"
+                android:text="@string/otimizacao_titulo"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="18dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.9"
+            android:background="@drawable/cartao_aparelho"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <ImageView
+                android:layout_width="120dp"
+                android:layout_height="75dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_projetor_grande" />
+
+            <TextView
+                android:id="@+id/aparelho_nome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:gravity="center"
+                android:maxLines="1"
+                android:textColor="@color/branco"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/aparelho_detalhes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:textColor="@color/aparelho_detalhe"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="14dp"
+            android:layout_weight="0.85"
+            android:orientation="vertical">
+
+            <LinearLayout style="@style/CartaoMetrica">
+
+                <LinearLayout style="@style/CabecalhoCartao">
+
+                    <ImageView
+                        style="@style/IconePequeno"
+                        android:src="@drawable/ic_chip" />
+
+                    <TextView
+                        style="@style/RotuloMetrica"
+                        android:text="@string/ram"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/ram_percentual"
+                    style="@style/ValorGrande" />
+
+                <TextView
+                    android:id="@+id/ram_detalhe"
+                    style="@style/DetalheMetrica" />
+
+                <ProgressBar
+                    android:id="@+id/ram_barra"
+                    style="@style/Barra"
+                    android:layout_width="match_parent"
+                    android:layout_marginStart="0dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginEnd="0dp"
+                    android:layout_weight="0"
+                    android:progressDrawable="@drawable/barra_verde" />
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/CartaoMetrica"
+                android:layout_marginTop="14dp">
+
+                <LinearLayout style="@style/CabecalhoCartao">
+
+                    <ImageView
+                        style="@style/IconePequeno"
+                        android:src="@drawable/ic_termometro" />
+
+                    <TextView
+                        style="@style/RotuloMetrica"
+                        android:text="@string/temperatura"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/temperatura_valor"
+                    style="@style/ValorGrande" />
+
+                <TextView
+                    android:id="@+id/temperatura_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:background="@drawable/selo_status"
+                    android:paddingStart="8dp"
+                    android:paddingTop="2dp"
+                    android:paddingEnd="8dp"
+                    android:paddingBottom="2dp"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="14dp"
+            android:layout_weight="0.85"
+            android:orientation="vertical">
+
+            <LinearLayout style="@style/CartaoMetrica">
+
+                <LinearLayout style="@style/CabecalhoCartao">
+
+                    <ImageView
+                        style="@style/IconePequeno"
+                        android:src="@drawable/ic_camadas" />
+
+                    <TextView
+                        style="@style/RotuloMetrica"
+                        android:text="@string/armazenamento"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/armazenamento_percentual"
+                    style="@style/ValorGrande" />
+
+                <TextView
+                    android:id="@+id/armazenamento_detalhe"
+                    style="@style/DetalheMetrica" />
+
+                <ProgressBar
+                    android:id="@+id/armazenamento_barra"
+                    style="@style/Barra"
+                    android:layout_width="match_parent"
+                    android:layout_marginStart="0dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginEnd="0dp"
+                    android:layout_weight="0"
+                    android:progressDrawable="@drawable/barra_azul" />
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/CartaoMetrica"
+                android:layout_marginTop="14dp">
+
+                <LinearLayout style="@style/CabecalhoCartao">
+
+                    <ImageView
+                        style="@style/IconePequeno"
+                        android:src="@drawable/ic_camadas" />
+
+                    <TextView
+                        style="@style/RotuloMetrica"
+                        android:text="@string/apps_segundo_plano"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/segundo_plano_valor"
+                    style="@style/ValorGrande" />
+
+                <TextView
+                    style="@style/DetalheMetrica"
+                    android:text="@string/abertos_em_segundo_plano" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="14dp"
+            android:layout_weight="1.15"
+            android:background="@drawable/cartao"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                android:id="@+id/botao_otimizar"
+                android:focusedByDefault="true"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:background="@drawable/botao_escuro"
+                android:clickable="true"
+                android:drawableStart="@drawable/ic_raio_branco"
+                android:drawablePadding="10dp"
+                android:focusable="true"
+                android:gravity="center"
+                android:maxLines="1"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:text="@string/otimizar_agora"
+                android:textColor="@color/branco"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:text="@string/descricao_otimizar"
+                android:textColor="?attr/cor_texto_suave"
+                android:textSize="12sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/apps_segundo_plano"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/lista_segundo_plano"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_marginTop="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/painel_lista"
+                android:lineSpacingExtra="4dp"
+                android:padding="10dp"
+                android:textColor="?attr/cor_texto_suave"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

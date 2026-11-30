@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_nome">Leve</string>
+    <string name="ola">Olá!</string>
+    <string name="ola_nome">Olá, %1$s!</string>
+
+    <string name="inicio">Início</string>
+    <string name="apps">Apps</string>
+    <string name="recentes">Recentes</string>
+
+    <string name="configuracoes">Configurações</string>
+    <string name="buscar">Buscar apps</string>
+    <string name="perfil">Perfil</string>
+
+    <string name="trailers">Trailers</string>
+    <string name="trailer_nao_abriu">Não deu para abrir o trailer.</string>
+    <string name="escolher_favoritos">Escolher favoritos</string>
+    <string name="favoritos">Favoritos</string>
+    <string name="ver_sistema_interno">Ver sistema interno</string>
+    <string name="adicionar">Adicionar</string>
+    <string name="app_nao_abriu">Não foi possível abrir %1$s</string>
+
+    <string name="ram">RAM</string>
+    <string name="armazenamento">Armazenamento</string>
+    <string name="temperatura">Temperatura</string>
+    <string name="indisponivel">Indisponível</string>
+    <string name="percentual">%1$d%%</string>
+    <string name="uso_de_total">%1$s de %2$s</string>
+    <string name="temp_normal">Normal</string>
+    <string name="temp_quente">Quente</string>
+    <string name="temp_critica">Crítica</string>
+    <string name="detalhes_aparelho">Android %1$s • %2$s RAM • %3$s</string>
+
+    <string name="otimizacao_titulo">Otimização do sistema</string>
+    <string name="voltar">Voltar</string>
+    <string name="otimizar_agora">Otimizar agora</string>
+    <string name="otimizando">Otimizando…</string>
+    <string name="seu_nome">Como você quer ser chamado?</string>
+    <string name="seu_nome_dica">Seu nome</string>
+    <string name="apps_segundo_plano">Segundo plano</string>
+    <string name="abertos_em_segundo_plano">Abertos sem estar na tela</string>
+    <string name="sem_acesso_segundo_plano">Sem permissão de diagnóstico (rode scripts/instalar.sh)</string>
+    <string name="nada_para_limpar">Nenhum app para fechar</string>
+    <string name="limite_favoritos">Limite de %1$d favoritos. Desmarque um para trocar.</string>
+    <string name="aguarde_otimizar">Aguarde %1$d s</string>
+    <string name="launcher_otimizada">Launcher otimizada</string>
+    <string name="descricao_otimizar">Fecha os apps em segundo plano</string>
+    <string name="trocar_foto">Trocar foto</string>
+    <string name="remover_foto">Remover foto</string>
+    <string name="escolha_foto">Escolha uma foto</string>
+    <string name="nenhuma_foto">Nenhuma foto encontrada</string>
+    <string name="sem_acesso_fotos">Sem permissão para ler fotos (rode scripts/instalar.sh)</string>
+    <string name="foto_nao_abriu">Não foi possível usar essa foto</string>
+    <string name="tema">Tema</string>
+    <string name="tema_claro">Claro</string>
+    <string name="tema_escuro">Escuro</string>
+    <string name="permita_depuracao">Permita a depuração no projetor para fechar todos</string>
+    <string name="sem_depuracao_rede">Ligue a depuração de rede para fechar todos</string>
+    <string name="alguns_nao_fecharam">Alguns apps não puderam ser fechados</string>
+    <string name="tema_cinema">Cinema</string>
+    <string name="tela_inicial">Tela inicial</string>
+    <string name="usar_leve_ao_ligar">Abrir a Leve ao ligar o projetor</string>
+    <string name="leve_eh_tela_inicial">A Leve agora é a tela inicial</string>
+    <string name="tela_original_de_volta">Tela original de volta</string>
+    <string name="tela_inicial_nao_trocou">Não deu para trocar a tela inicial</string>
+    <string name="acoes_do_sistema">Ações do sistema</string>
+    <string name="reiniciar">Reiniciar</string>
+    <string name="desligar">Desligar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="reiniciando">Reiniciando…</string>
+    <string name="desligando">Desligando…</string>
+    <string name="acao_nao_executou">Não deu para executar a ação</string>
+</resources>

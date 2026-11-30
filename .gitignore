@@ -1,0 +1,32 @@
+# Backups, logs e retratos do aparelho: contêm serial, MAC e outros dados pessoais
+backups/
+*.img
+*.log
+estado-*.txt
+
+# Binários de terceiros (baixe das fontes oficiais, veja o README)
+*.apk
+
+# Chaves e segredos
+*.key
+*.pem
+id_*
+.env
+.env.*
+
+# Sistema e editores
+.DS_Store
+.vscode/
+.idea/
+
+# Chave SSH da ponte com o Termux (a privada nunca vai para o git)
+acesso/pc/chave/
+
+# Build da launcher
+launcher/build/
+*.keystore
+*.jks
+
+# Configuração local do Claude Code (não é do projeto)
+.claude/
+.mcp.json

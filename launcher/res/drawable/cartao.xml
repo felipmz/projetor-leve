@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:top="4dp">
+        <shape>
+            <solid android:color="?attr/cor_sombra_longe" />
+            <corners android:radius="18dp" />
+        </shape>
+    </item>
+    <item android:top="2dp" android:bottom="1dp">
+        <shape>
+            <solid android:color="?attr/cor_sombra_perto" />
+            <corners android:radius="18dp" />
+        </shape>
+    </item>
+    <item android:bottom="3dp">
+        <shape>
+            <solid android:color="?attr/cor_cartao" />
+            <stroke android:width="1.5dp" android:color="?attr/cor_cartao_borda" />
+            <corners android:radius="18dp" />
+        </shape>
+    </item>
+</layer-list>

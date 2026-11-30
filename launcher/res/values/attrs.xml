@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cores que mudam com o tema. Cada tema (styles.xml) define todas. -->
+<resources>
+    <attr name="cor_fundo_topo" format="color" />
+    <attr name="cor_fundo_meio" format="color" />
+    <attr name="cor_fundo_base" format="color" />
+    <attr name="cor_cartao" format="color" />
+    <attr name="cor_cartao_borda" format="color" />
+    <attr name="cor_slot" format="color" />
+    <attr name="cor_texto" format="color" />
+    <attr name="cor_texto_suave" format="color" />
+    <attr name="cor_trilho" format="color" />
+    <attr name="cor_sombra_perto" format="color" />
+    <attr name="cor_sombra_longe" format="color" />
+    <attr name="cor_selo" format="color" />
+    <attr name="cor_botao" format="color" />
+    <attr name="cor_botao_foco" format="color" />
+    <!-- Linha fina por dentro do anel laranja de foco. -->
+    <attr name="cor_foco_interno" format="color" />
+    <!-- Aba escolhida e botão redondo em foco. -->
+    <attr name="cor_destaque" format="color" />
+    <!-- Anel de foco (laranja nos temas claro/escuro, vermelho no Cinema). -->
+    <attr name="cor_foco" format="color" />
+    <!-- Fundo da prateleira de apps: caixa ou nada. -->
+    <attr name="fundo_prateleira" format="reference" />
+    <!-- Fonte dos títulos (saudação, seções, telas). -->
+    <attr name="fonte_titulo" format="reference|string" />
+    <!-- Cinema: luz de fundo na cor do app focado e app focado em realce. -->
+    <attr name="luz_ambiente" format="boolean" />
+    <!-- Anel de seleção desenhado pela grade (no Cinema é o próprio bloco que desenha). -->
+    <attr name="seletor_grade" format="reference" />
+    <!-- Fundo e borda das janelas por cima da tela (perfil): sempre opacos. -->
+    <attr name="cor_dialogo" format="color" />
+    <attr name="cor_dialogo_borda" format="color" />
+    <!-- Prateleira com caixa corta os apps na borda; sem caixa (Cinema) deixa o neon aparecer. -->
+    <attr name="recortar_prateleira" format="boolean" />
+</resources>
